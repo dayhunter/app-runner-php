@@ -1,12 +1,12 @@
 <?php
 
-declare(strict_types=1);
-
 /**
  * App Runner PHP - Application Entry Point
  *
  * A simple PHP application deployed on AWS App Runner.
  */
+
+declare(strict_types=1);
 
 $appName = 'App Runner PHP';
 $appVersion = '1.0.0';
